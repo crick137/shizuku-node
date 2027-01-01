@@ -16,7 +16,7 @@ const XHTTP_PORT = 5001;
 const UUID = process.env.UUID || crypto.randomUUID();
 const WS_PATH = process.env.WS_PATH || "/ws-" + crypto.randomBytes(4).toString("hex");
 const XHTTP_PATH = process.env.XHTTP_PATH || "/xh-" + crypto.randomBytes(4).toString("hex");
-const ROOT = __dirname;
+const ROOT = require("os").tmpdir();
 const XRAY = path.join(ROOT, "xray");
 
 function download(url, dest, redirects = 0) {
